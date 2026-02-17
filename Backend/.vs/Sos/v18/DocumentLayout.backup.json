@@ -1,0 +1,1864 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Learning\\Kursach\\SOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\services\\smtpemailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\services\\smtpemailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\interface\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\interface\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\likepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\likepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\friends.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\friends.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\blacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\blacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\chatuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\chatuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\codeready.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\codeready.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\messagegalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\messagegalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\efrepository\\efchatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\efrepository\\efchatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\efrepository\\efuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\efrepository\\efuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\data\\dbcontextpgaek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\dbcontextpgaek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\efrepository\\efinteractionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\efrepository\\efinteractionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\sockethandler\\messagesockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\sockethandler\\messagesockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\efrepository\\efmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\efrepository\\efmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\interface\\iinteractionlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\interface\\iinteractionlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\changeemail\\changeemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\changeemail\\changeemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\changeemail\\changeemailcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\changeemail\\changeemailcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\interface\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\interface\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\blacklistconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\blacklistconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\getchatall\\getchatallhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\getchatall\\getchatallhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\getchatall\\getchatallcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\getchatall\\getchatallcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\sockethandler\\chatsockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\sockethandler\\chatsockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\postgallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\postgallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\subcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\subcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\usergallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\usergallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\messagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\messagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\exportchats\\exportchatshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\exportchats\\exportchatshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\exportchats\\exportchatscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\exportchats\\exportchatscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\exportchatslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\exportchatslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\sockethandler\\usersockethandler .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\sockethandler\\usersockethandler .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\createchatdirect\\createchatdirectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\createchatdirect\\createchatdirectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|d:\\learning\\kursach\\sos\\api\\sockethandler\\interactionlistsockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665AD4B-8A95-4C5D-BBC9-C85AC32C86BE}|API\\API.csproj|solutionrelative:api\\sockethandler\\interactionlistsockethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\getuserinteractionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\getuserinteractionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\getusersfriendcommand\\getusersfriendhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\getusersfriendcommand\\getusersfriendhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\getusersfriendcommand\\getusersfriendcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\getusersfriendcommand\\getusersfriendcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\interactionfriend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\interactionfriend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\getmessagechat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\getmessagechat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\getchatall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\getchatall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\emailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\emailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\createmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\createmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\createchatdirect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\createchatdirect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\checkpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\checkpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\checkcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\checkcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\changemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\changemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\changeemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\changeemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\getusersetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\getusersetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\registrationuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\registrationuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\interface\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\interface\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\getuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\getuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\togglefriend\\togglefriendhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\togglefriend\\togglefriendhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\togglefriend\\togglefriendcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\togglefriend\\togglefriendcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\toggleblacklist\\toggleblacklisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\toggleblacklist\\toggleblacklisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\interactionlist\\toggleblacklist\\toggleblacklistcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\interactionlist\\toggleblacklist\\toggleblacklistcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\friendsconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\friendsconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\registrationuser\\registrationuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\registrationuser\\registrationuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\changemessage\\changemessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\changemessage\\changemessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\changemessage\\changemessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\changemessage\\changemessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\createmessage\\createmessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\createmessage\\createmessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\getmessagechat\\getmessagechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\getmessagechat\\getmessagechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\clearmessage\\clearmessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\clearmessage\\clearmessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\deletemessage\\deletemessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\deletemessage\\deletemessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\deletemessage\\deletemessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\deletemessage\\deletemessagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\getmessagechat\\getmessagechathandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\getmessagechat\\getmessagechathandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\clearmessage\\clearmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\clearmessage\\clearmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\message\\createmessage\\createmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\message\\createmessage\\createmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\deletechat\\deletechathandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\deletechat\\deletechathandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\deletechat\\deletechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\deletechat\\deletechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\chatconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\chatconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\messageconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\messageconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\userconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\userconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\migrations\\20251218234420_changemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20251218234420_changemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\registrationuser\\registrationusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\registrationuser\\registrationusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getuseremail\\getuseremailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getuseremail\\getuseremailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\chat\\createchatdirect\\createchatdirecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\chat\\createchatdirect\\createchatdirecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getuseremail\\getuseremailcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getuseremail\\getuseremailcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\resetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\resetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\dto\\registrationuserresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\dto\\registrationuserresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getusers\\getusershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getusers\\getusershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getusers\\getuserscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getusers\\getuserscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getuser\\getuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getuser\\getuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\getuser\\getusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\getuser\\getusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\changeuser\\changeusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\changeuser\\changeusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\changeuser\\changeuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\changeuser\\changeuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\sendcode\\olduser\\sendcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\sendcode\\olduser\\sendcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\sendcode\\olduser\\sendcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\sendcode\\olduser\\sendcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\resetpassword\\resetpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\resetpassword\\resetpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\sendcode\\newuser\\sendcodenewuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\sendcode\\newuser\\sendcodenewuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\sendcode\\newuser\\sendcodenewusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\sendcode\\newuser\\sendcodenewusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\deleteuserandcode\\deleteuserandcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\deleteuserandcode\\deleteuserandcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\chekcode\\checkcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\chekcode\\checkcodecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\checkpassword\\checkpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\checkpassword\\checkpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\checkpassword\\checkpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\checkpassword\\checkpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\resetpassword\\resetpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\resetpassword\\resetpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\chekcode\\checkcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\chekcode\\checkcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|d:\\learning\\kursach\\sos\\application\\user\\deleteuserandcode\\deleteuserandcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54575811-EDBA-4BB8-AD08-8D5D5BE26DBA}|Application\\Application.csproj|solutionrelative:application\\user\\deleteuserandcode\\deleteuserandcodehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|d:\\learning\\kursach\\sos\\contracts\\contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E35D54F4-B6E6-4060-916B-489CC2FF6253}|Contracts\\Contracts.csproj|solutionrelative:contracts\\contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|d:\\learning\\kursach\\sos\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF97F990-9F7C-481C-AB76-10EEDEDDA173}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\chatuserconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\chatuserconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\commentconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\commentconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\likepostcofigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\likepostcofigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\postconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\postconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\postgalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\postgalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|d:\\learning\\kursach\\sos\\infrastructure\\configure\\usergalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2FD6D8-23B9-4AB1-8F99-C4E9B0801B42}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configure\\usergalleryconfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\User.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\User.cs",
+              "RelativeToolTip": "Domain\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:55:08.923Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BlackList.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\BlackList.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\BlackList.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\BlackList.cs",
+              "RelativeToolTip": "Domain\\Model\\BlackList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:54:25.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Friends.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Friends.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\Friends.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Friends.cs",
+              "RelativeToolTip": "Domain\\Model\\Friends.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:54:45.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LikePost.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\LikePost.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\LikePost.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\LikePost.cs",
+              "RelativeToolTip": "Domain\\Model\\LikePost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:54:49.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Message.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\Message.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Message.cs",
+              "RelativeToolTip": "Domain\\Model\\Message.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:53:02.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MessageGalleryConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\MessageGalleryConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\MessageGalleryConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\MessageGalleryConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\MessageGalleryConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:17:44.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EfChatRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfChatRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\EfRepository\\EfChatRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfChatRepository.cs",
+              "RelativeToolTip": "Infrastructure\\EfRepository\\EfChatRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwHEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T00:59:56.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EfUserRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfUserRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\EfRepository\\EfUserRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfUserRepository.cs",
+              "RelativeToolTip": "Infrastructure\\EfRepository\\EfUserRepository.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAQwCIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:41:58.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Domain\\Interface\\IEmailService.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IEmailService.cs",
+              "RelativeToolTip": "Domain\\Interface\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:05:52.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SmtpEmailService .cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Services\\SmtpEmailService .cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\SmtpEmailService .cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Services\\SmtpEmailService .cs",
+              "RelativeToolTip": "Domain\\Services\\SmtpEmailService .cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAewA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:57:56.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatUser.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\ChatUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\ChatUser.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\ChatUser.cs",
+              "RelativeToolTip": "Domain\\Model\\ChatUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:48:49.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CodeReady.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\CodeReady.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\CodeReady.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\CodeReady.cs",
+              "RelativeToolTip": "Domain\\Model\\CodeReady.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:54:38.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DbContextPGAEK.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Data\\DbContextPGAEK.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\DbContextPGAEK.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Data\\DbContextPGAEK.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\DbContextPGAEK.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA9wCkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:18:52.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EfInteractionList.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfInteractionList.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\EfRepository\\EfInteractionList.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfInteractionList.cs",
+              "RelativeToolTip": "Infrastructure\\EfRepository\\EfInteractionList.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:17:18.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MessageSocketHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\MessageSocketHandler.cs",
+              "RelativeDocumentMoniker": "API\\SocketHandler\\MessageSocketHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\MessageSocketHandler.cs",
+              "RelativeToolTip": "API\\SocketHandler\\MessageSocketHandler.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:26:02.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EfMessageRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfMessageRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\EfRepository\\EfMessageRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\EfRepository\\EfMessageRepository.cs",
+              "RelativeToolTip": "Infrastructure\\EfRepository\\EfMessageRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:20:45.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IInteractionListRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IInteractionListRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interface\\IInteractionListRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IInteractionListRepository.cs",
+              "RelativeToolTip": "Domain\\Interface\\IInteractionListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:14:27.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChangeEmailHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeEmail\\ChangeEmailHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChangeEmail\\ChangeEmailHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeEmail\\ChangeEmailHandler.cs",
+              "RelativeToolTip": "Application\\User\\ChangeEmail\\ChangeEmailHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:58:15.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChangeEmailCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeEmail\\ChangeEmailCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChangeEmail\\ChangeEmailCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeEmail\\ChangeEmailCommand.cs",
+              "RelativeToolTip": "Application\\User\\ChangeEmail\\ChangeEmailCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:57:46.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:16:34.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IChatRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IChatRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interface\\IChatRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IChatRepository.cs",
+              "RelativeToolTip": "Domain\\Interface\\IChatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T01:09:56.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T18:55:15.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:25:27.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BlackListConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\BlackListConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\BlackListConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\BlackListConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\BlackListConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:12:08.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetChatAllHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\GetChatAll\\GetChatAllHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\GetChatAll\\GetChatAllHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\GetChatAll\\GetChatAllHandler.cs",
+              "RelativeToolTip": "Application\\Chat\\GetChatAll\\GetChatAllHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:04:25.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetChatAllCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\GetChatAll\\GetChatAllCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\GetChatAll\\GetChatAllCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\GetChatAll\\GetChatAllCommand.cs",
+              "RelativeToolTip": "Application\\Chat\\GetChatAll\\GetChatAllCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:04:09.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChatSocketHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\ChatSocketHandler.cs",
+              "RelativeDocumentMoniker": "API\\SocketHandler\\ChatSocketHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\ChatSocketHandler.cs",
+              "RelativeToolTip": "API\\SocketHandler\\ChatSocketHandler.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAswMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:36:35.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserGallery.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\UserGallery.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\UserGallery.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\UserGallery.cs",
+              "RelativeToolTip": "Domain\\Model\\UserGallery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:53:19.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PostGallery.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\PostGallery.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\PostGallery.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\PostGallery.cs",
+              "RelativeToolTip": "Domain\\Model\\PostGallery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:42:12.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SubComment.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\SubComment.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\SubComment.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\SubComment.cs",
+              "RelativeToolTip": "Domain\\Model\\SubComment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:38:22.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Post.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\Post.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Post.cs",
+              "RelativeToolTip": "Domain\\Model\\Post.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:40:01.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Comment.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\Comment.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Comment.cs",
+              "RelativeToolTip": "Domain\\Model\\Comment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:38:41.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MessageGallery.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\MessageGallery.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\MessageGallery.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\MessageGallery.cs",
+              "RelativeToolTip": "Domain\\Model\\MessageGallery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:54:56.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Chat.cs",
+              "RelativeDocumentMoniker": "Domain\\Model\\Chat.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Model\\Chat.cs",
+              "RelativeToolTip": "Domain\\Model\\Chat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:47:33.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "API.http",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\API.http",
+              "RelativeDocumentMoniker": "API\\API.http",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\API.http",
+              "RelativeToolTip": "API\\API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-25T18:55:21.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ExportChatsHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\ExportChats\\ExportChatsHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\ExportChats\\ExportChatsHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\ExportChats\\ExportChatsHandler.cs",
+              "RelativeToolTip": "Application\\Chat\\ExportChats\\ExportChatsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:27:53.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ExportChatsCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\ExportChats\\ExportChatsCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\ExportChats\\ExportChatsCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\ExportChats\\ExportChatsCommand.cs",
+              "RelativeToolTip": "Application\\Chat\\ExportChats\\ExportChatsCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:16:52.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ExportChatsList.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ExportChatsList.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\ExportChatsList.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ExportChatsList.cs",
+              "RelativeToolTip": "Contracts\\DTO\\ExportChatsList.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:17:49.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserSocketHandler .cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\UserSocketHandler .cs",
+              "RelativeDocumentMoniker": "API\\SocketHandler\\UserSocketHandler .cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\UserSocketHandler .cs",
+              "RelativeToolTip": "API\\SocketHandler\\UserSocketHandler .cs",
+              "ViewState": "AgIAAM0BAAAAAAAAAAAswPYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:36:31.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateChatDirectCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\CreateChatDirect\\CreateChatDirectCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\CreateChatDirect\\CreateChatDirectCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\CreateChatDirect\\CreateChatDirectCommand.cs",
+              "RelativeToolTip": "Application\\Chat\\CreateChatDirect\\CreateChatDirectCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:40:29.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "InteractionListSocketHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\InteractionListSocketHandler.cs",
+              "RelativeDocumentMoniker": "API\\SocketHandler\\InteractionListSocketHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\API\\SocketHandler\\InteractionListSocketHandler.cs",
+              "RelativeToolTip": "API\\SocketHandler\\InteractionListSocketHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:59:21.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GetUserInteractionList.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUserInteractionList.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\GetUserInteractionList.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUserInteractionList.cs",
+              "RelativeToolTip": "Contracts\\DTO\\GetUserInteractionList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T00:56:34.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GetUsersFriendHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendHandler.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendHandler.cs",
+              "RelativeToolTip": "Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T01:05:10.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GetUsersFriendCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendCommand.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendCommand.cs",
+              "RelativeToolTip": "Application\\InteractionList\\GetUsersFriendCommand\\GetUsersFriendCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T01:03:47.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "InteractionFriend.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\InteractionFriend.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\InteractionFriend.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\InteractionFriend.cs",
+              "RelativeToolTip": "Contracts\\DTO\\InteractionFriend.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:03:01.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GetMessageChat.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetMessageChat.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\GetMessageChat.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetMessageChat.cs",
+              "RelativeToolTip": "Contracts\\DTO\\GetMessageChat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:39:24.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetChatAll.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetChatAll.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\GetChatAll.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetChatAll.cs",
+              "RelativeToolTip": "Contracts\\DTO\\GetChatAll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T22:54:27.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EmailResponse.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\EmailResponse.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\EmailResponse.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\EmailResponse.cs",
+              "RelativeToolTip": "Contracts\\DTO\\EmailResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:35:29.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CreateMessage.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CreateMessage.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\CreateMessage.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CreateMessage.cs",
+              "RelativeToolTip": "Contracts\\DTO\\CreateMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:14:10.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CreateChatDirect.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CreateChatDirect.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\CreateChatDirect.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CreateChatDirect.cs",
+              "RelativeToolTip": "Contracts\\DTO\\CreateChatDirect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:48:16.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CheckPassword.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CheckPassword.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\CheckPassword.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CheckPassword.cs",
+              "RelativeToolTip": "Contracts\\DTO\\CheckPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:27:12.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CheckCode.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CheckCode.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\CheckCode.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\CheckCode.cs",
+              "RelativeToolTip": "Contracts\\DTO\\CheckCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:47:19.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ChangeMessage.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ChangeMessage.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\ChangeMessage.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ChangeMessage.cs",
+              "RelativeToolTip": "Contracts\\DTO\\ChangeMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:24:13.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ChangeEmail.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ChangeEmail.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\ChangeEmail.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ChangeEmail.cs",
+              "RelativeToolTip": "Contracts\\DTO\\ChangeEmail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:10:06.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GetUserSetting.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUserSetting.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\GetUserSetting.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUserSetting.cs",
+              "RelativeToolTip": "Contracts\\DTO\\GetUserSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:19:32.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RegistrationUserDto.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\RegistrationUserDto.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\RegistrationUserDto.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\RegistrationUserDto.cs",
+              "RelativeToolTip": "Contracts\\DTO\\RegistrationUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:01:26.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IMessageRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IMessageRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interface\\IMessageRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IMessageRepository.cs",
+              "RelativeToolTip": "Domain\\Interface\\IMessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:19:58.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "GetUser.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUser.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\GetUser.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\GetUser.cs",
+              "RelativeToolTip": "Contracts\\DTO\\GetUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:09:25.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ToggleFriendHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleFriend\\ToggleFriendHandler.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\ToggleFriend\\ToggleFriendHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleFriend\\ToggleFriendHandler.cs",
+              "RelativeToolTip": "Application\\InteractionList\\ToggleFriend\\ToggleFriendHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:13:26.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ToggleFriendCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleFriend\\ToggleFriendCommand.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\ToggleFriend\\ToggleFriendCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleFriend\\ToggleFriendCommand.cs",
+              "RelativeToolTip": "Application\\InteractionList\\ToggleFriend\\ToggleFriendCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:12:17.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ToggleBlackListHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleBlackList\\ToggleBlackListHandler.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\ToggleBlackList\\ToggleBlackListHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleBlackList\\ToggleBlackListHandler.cs",
+              "RelativeToolTip": "Application\\InteractionList\\ToggleBlackList\\ToggleBlackListHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:34:25.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ToggleBlackListCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleBlackList\\ToggleBlackListCommand.cs",
+              "RelativeDocumentMoniker": "Application\\InteractionList\\ToggleBlackList\\ToggleBlackListCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\InteractionList\\ToggleBlackList\\ToggleBlackListCommand.cs",
+              "RelativeToolTip": "Application\\InteractionList\\ToggleBlackList\\ToggleBlackListCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:34:13.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FriendsConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\FriendsConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\FriendsConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\FriendsConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\FriendsConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:28:41.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RegistrationUserHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\RegistrationUser\\RegistrationUserHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\RegistrationUser\\RegistrationUserHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\RegistrationUser\\RegistrationUserHandler.cs",
+              "RelativeToolTip": "Application\\User\\RegistrationUser\\RegistrationUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:05:15.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interface\\IUserRepository.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "Domain\\Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:40:36.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CreateMessageCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\CreateMessage\\CreateMessageCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\CreateMessage\\CreateMessageCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\CreateMessage\\CreateMessageCommand.cs",
+              "RelativeToolTip": "Application\\Message\\CreateMessage\\CreateMessageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:12:53.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ChangeMessageHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ChangeMessage\\ChangeMessageHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\ChangeMessage\\ChangeMessageHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ChangeMessage\\ChangeMessageHandler.cs",
+              "RelativeToolTip": "Application\\Message\\ChangeMessage\\ChangeMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:23:22.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ChangeMessageCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ChangeMessage\\ChangeMessageCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\ChangeMessage\\ChangeMessageCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ChangeMessage\\ChangeMessageCommand.cs",
+              "RelativeToolTip": "Application\\Message\\ChangeMessage\\ChangeMessageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:22:59.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "GetMessageChatCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\GetMessageChat\\GetMessageChatCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\GetMessageChat\\GetMessageChatCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\GetMessageChat\\GetMessageChatCommand.cs",
+              "RelativeToolTip": "Application\\Message\\GetMessageChat\\GetMessageChatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:38:18.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ClearMessageCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ClearMessage\\ClearMessageCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\ClearMessage\\ClearMessageCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ClearMessage\\ClearMessageCommand.cs",
+              "RelativeToolTip": "Application\\Message\\ClearMessage\\ClearMessageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:12:24.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "DeleteMessageHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\DeleteMessage\\DeleteMessageHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\DeleteMessage\\DeleteMessageHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\DeleteMessage\\DeleteMessageHandler.cs",
+              "RelativeToolTip": "Application\\Message\\DeleteMessage\\DeleteMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:06:39.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "DeleteMessageCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\DeleteMessage\\DeleteMessageCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\DeleteMessage\\DeleteMessageCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\DeleteMessage\\DeleteMessageCommand.cs",
+              "RelativeToolTip": "Application\\Message\\DeleteMessage\\DeleteMessageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:06:04.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "GetMessageChatHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\GetMessageChat\\GetMessageChatHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\GetMessageChat\\GetMessageChatHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\GetMessageChat\\GetMessageChatHandler.cs",
+              "RelativeToolTip": "Application\\Message\\GetMessageChat\\GetMessageChatHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:41:34.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ClearMessageHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ClearMessage\\ClearMessageHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\ClearMessage\\ClearMessageHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\ClearMessage\\ClearMessageHandler.cs",
+              "RelativeToolTip": "Application\\Message\\ClearMessage\\ClearMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:13:07.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CreateMessageHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\CreateMessage\\CreateMessageHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Message\\CreateMessage\\CreateMessageHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Message\\CreateMessage\\CreateMessageHandler.cs",
+              "RelativeToolTip": "Application\\Message\\CreateMessage\\CreateMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:13:06.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DeleteChatHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\DeleteChat\\DeleteChatHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\DeleteChat\\DeleteChatHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\DeleteChat\\DeleteChatHandler.cs",
+              "RelativeToolTip": "Application\\Chat\\DeleteChat\\DeleteChatHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:20:15.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DeleteChatCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\DeleteChat\\DeleteChatCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\DeleteChat\\DeleteChatCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\DeleteChat\\DeleteChatCommand.cs",
+              "RelativeToolTip": "Application\\Chat\\DeleteChat\\DeleteChatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:19:38.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ChatConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\ChatConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\ChatConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\ChatConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\ChatConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:45:01.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "20251218234420_ChangeMessage.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Migrations\\20251218234420_ChangeMessage.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20251218234420_ChangeMessage.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Migrations\\20251218234420_ChangeMessage.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20251218234420_ChangeMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwDQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:04:13.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "MessageConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\MessageConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\MessageConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\MessageConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\MessageConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:52:29.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "UserConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\UserConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\UserConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\UserConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\UserConfigure.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAIBJwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:48:59.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "RegistrationUserCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\RegistrationUser\\RegistrationUserCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\RegistrationUser\\RegistrationUserCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\RegistrationUser\\RegistrationUserCommand.cs",
+              "RelativeToolTip": "Application\\User\\RegistrationUser\\RegistrationUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:03:30.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "GetUserEmailHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUserEmail\\GetUserEmailHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUserEmail\\GetUserEmailHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUserEmail\\GetUserEmailHandler.cs",
+              "RelativeToolTip": "Application\\User\\GetUserEmail\\GetUserEmailHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:06:33.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "CreateChatDirectHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\CreateChatDirect\\CreateChatDirectHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Chat\\CreateChatDirect\\CreateChatDirectHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\Chat\\CreateChatDirect\\CreateChatDirectHandler.cs",
+              "RelativeToolTip": "Application\\Chat\\CreateChatDirect\\CreateChatDirectHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:40:43.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "GetUserEmailCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUserEmail\\GetUserEmailCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUserEmail\\GetUserEmailCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUserEmail\\GetUserEmailCommand.cs",
+              "RelativeToolTip": "Application\\User\\GetUserEmail\\GetUserEmailCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:06:26.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ResetPassword.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ResetPassword.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\ResetPassword.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\ResetPassword.cs",
+              "RelativeToolTip": "Contracts\\DTO\\ResetPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T00:07:02.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Userdto.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\Userdto.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\Userdto.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\Userdto.cs",
+              "RelativeToolTip": "Contracts\\DTO\\Userdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:46:33.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "UpdateUser.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\UpdateUser.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\UpdateUser.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\UpdateUser.cs",
+              "RelativeToolTip": "Contracts\\DTO\\UpdateUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:38:08.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "RegistrationUserResult.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\RegistrationUserResult.cs",
+              "RelativeDocumentMoniker": "Contracts\\DTO\\RegistrationUserResult.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\DTO\\RegistrationUserResult.cs",
+              "RelativeToolTip": "Contracts\\DTO\\RegistrationUserResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:04:50.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "GetUsersHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUsers\\GetUsersHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUsers\\GetUsersHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUsers\\GetUsersHandler.cs",
+              "RelativeToolTip": "Application\\User\\GetUsers\\GetUsersHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:01:20.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "GetUsersCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUsers\\GetUsersCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUsers\\GetUsersCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUsers\\GetUsersCommand.cs",
+              "RelativeToolTip": "Application\\User\\GetUsers\\GetUsersCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:01:11.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "GetUserHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUser\\GetUserHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUser\\GetUserHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUser\\GetUserHandler.cs",
+              "RelativeToolTip": "Application\\User\\GetUser\\GetUserHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:07:46.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "GetUserCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUser\\GetUserCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\GetUser\\GetUserCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\GetUser\\GetUserCommand.cs",
+              "RelativeToolTip": "Application\\User\\GetUser\\GetUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:07:34.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ChangeUserCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeUser\\ChangeUserCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChangeUser\\ChangeUserCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeUser\\ChangeUserCommand.cs",
+              "RelativeToolTip": "Application\\User\\ChangeUser\\ChangeUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T23:27:56.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "ChangeUserHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeUser\\ChangeUserHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChangeUser\\ChangeUserHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChangeUser\\ChangeUserHandler.cs",
+              "RelativeToolTip": "Application\\User\\ChangeUser\\ChangeUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T23:29:39.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "SendCodeCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\OldUser\\SendCodeCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\SendCode\\OldUser\\SendCodeCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\OldUser\\SendCodeCommand.cs",
+              "RelativeToolTip": "Application\\User\\SendCode\\OldUser\\SendCodeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:46:39.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "SendCodeHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\OldUser\\SendCodeHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\SendCode\\OldUser\\SendCodeHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\OldUser\\SendCodeHandler.cs",
+              "RelativeToolTip": "Application\\User\\SendCode\\OldUser\\SendCodeHandler.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvygAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:47:52.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "ResetPasswordHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ResetPassword\\ResetPasswordHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ResetPassword\\ResetPasswordHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ResetPassword\\ResetPasswordHandler.cs",
+              "RelativeToolTip": "Application\\User\\ResetPassword\\ResetPasswordHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBoAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:55:33.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "SendCodeNewUserHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\NewUser\\SendCodeNewUserHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\SendCode\\NewUser\\SendCodeNewUserHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\NewUser\\SendCodeNewUserHandler.cs",
+              "RelativeToolTip": "Application\\User\\SendCode\\NewUser\\SendCodeNewUserHandler.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAlwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:58:11.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "SendCodeNewUserCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\NewUser\\SendCodeNewUserCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\SendCode\\NewUser\\SendCodeNewUserCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\SendCode\\NewUser\\SendCodeNewUserCommand.cs",
+              "RelativeToolTip": "Application\\User\\SendCode\\NewUser\\SendCodeNewUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T00:29:57.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "DeleteUserAndCodeCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeCommand.cs",
+              "RelativeToolTip": "Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:02:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "CheckCodeCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChekCode\\CheckCodeCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChekCode\\CheckCodeCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChekCode\\CheckCodeCommand.cs",
+              "RelativeToolTip": "Application\\User\\ChekCode\\CheckCodeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:23:44.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "CheckPasswordHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\CheckPassword\\CheckPasswordHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\CheckPassword\\CheckPasswordHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\CheckPassword\\CheckPasswordHandler.cs",
+              "RelativeToolTip": "Application\\User\\CheckPassword\\CheckPasswordHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:25:31.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "CheckPasswordCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\CheckPassword\\CheckPasswordCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\CheckPassword\\CheckPasswordCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\CheckPassword\\CheckPasswordCommand.cs",
+              "RelativeToolTip": "Application\\User\\CheckPassword\\CheckPasswordCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:24:51.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "ResetPasswordCommand.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ResetPassword\\ResetPasswordCommand.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ResetPassword\\ResetPasswordCommand.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ResetPassword\\ResetPasswordCommand.cs",
+              "RelativeToolTip": "Application\\User\\ResetPassword\\ResetPasswordCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:54:31.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "CheckCodeHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChekCode\\CheckCodeHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\ChekCode\\CheckCodeHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\ChekCode\\CheckCodeHandler.cs",
+              "RelativeToolTip": "Application\\User\\ChekCode\\CheckCodeHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:24:59.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "DeleteUserAndCodeHandler.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeHandler.cs",
+              "RelativeDocumentMoniker": "Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeHandler.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeHandler.cs",
+              "RelativeToolTip": "Application\\User\\DeleteUserAndCode\\DeleteUserAndCodeHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:04:40.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "Contracts.csproj",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Contracts\\Contracts.csproj",
+              "RelativeDocumentMoniker": "Contracts\\Contracts.csproj",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Contracts\\Contracts.csproj",
+              "RelativeToolTip": "Contracts\\Contracts.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T19:53:20.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T13:13:36.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "ChatUserConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\ChatUserConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\ChatUserConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\ChatUserConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\ChatUserConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:13:36.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "CommentConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\CommentConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\CommentConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\CommentConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\CommentConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:46:40.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "LikePostCofigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\LikePostCofigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\LikePostCofigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\LikePostCofigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\LikePostCofigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:15:14.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "PostConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\PostConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\PostConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\PostConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\PostConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:40:56.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "PostGalleryConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\PostGalleryConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\PostGalleryConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\PostGalleryConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\PostGalleryConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:18:27.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "UserGalleryConfigure.cs",
+              "DocumentMoniker": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\UserGalleryConfigure.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configure\\UserGalleryConfigure.cs",
+              "ToolTip": "D:\\Learning\\Kursach\\SOS\\Infrastructure\\Configure\\UserGalleryConfigure.cs",
+              "RelativeToolTip": "Infrastructure\\Configure\\UserGalleryConfigure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:16:27.319Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

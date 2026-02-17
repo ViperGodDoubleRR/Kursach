@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Domain": {
+      "commandName": "Project"
+    },
+    "Профиль 1": {
+      "commandName": "Project",
+      "workingDirectory": "D:\\Learning\\Kursach\\SOS\\API"
+    }
+  }
+}
